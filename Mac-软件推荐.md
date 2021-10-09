@@ -1,5 +1,6 @@
 ## 系统：
 1. [pap.er](https://paper.meiyuan.in/) 可使用 unsplash 上的壁纸
+2. [Cheatsheet](https://cheatsheet-mac.en.softonic.com/mac) 显示当前软件快捷键
 
 ## 音视频及资源搜索：
 1. [网易云音乐](https://music.163.com/#/download) 音乐播放
